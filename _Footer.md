@@ -1,0 +1,1 @@
+<a href="https://kennyl.design/licensekeys"><img src="images/brand/logo.png" alt="LicenseKeys Footer" width="35" />LicenseKeys, Licensing system.</a>
