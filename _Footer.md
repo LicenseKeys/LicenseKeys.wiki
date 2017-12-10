@@ -1,1 +1,1 @@
-<a href="https://kennyl.design/licensekeys"><img src="images/brand/logo.png" alt="LicenseKeys Footer" width="35" />LicenseKeys, Licensing system.</a>
+<a href="https://kennyl.design/licensekeys"><img src="images/brand/logo.png" alt="LicenseKeys Footer" width="35" />LicenseKeys, a PHP Software Licensing System.</a>
